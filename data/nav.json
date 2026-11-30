@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-11-27T18:04:11.591Z",
+  "timestamp": "2026-11-30T03:56:33.639Z",
   "sk_square": {
     "code": "402340",
     "price": {
       "code": "402340",
       "name": "SK스퀘어",
-      "price": 687000,
-      "change": 5.37,
-      "change_price": 35000,
-      "volume": 411897,
+      "price": 763000,
+      "change": 11.06,
+      "change_price": 76000,
+      "volume": 346621,
       "market": "코스피",
-      "market_status": "장마감",
+      "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-11-27T20:00:00+09:00",
+      "traded_at": "2026-11-30T12:56:32.85+09:00",
       "source": "네이버금융(정규장 현재가)"
     },
     "shares": {
@@ -26,14 +26,14 @@
     "price": {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1111000,
-      "change": 5.51,
-      "change_price": 58000,
-      "volume": 3023956,
+      "price": 1203000,
+      "change": 8.38,
+      "change_price": 93000,
+      "volume": 2635573,
       "market": "코스피",
-      "market_status": "장마감",
+      "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-11-27T20:00:00+09:00",
+      "traded_at": "2026-11-30T12:56:32.852271+09:00",
       "source": "네이버금융(정규장 현재가)"
     }
   },
@@ -41,8 +41,8 @@
     "company": "SK하이닉스(주)",
     "shares": 146100000,
     "ratio": 20.07,
-    "market_value": 162317100000000,
-    "hynix_unit_price": 1111000
+    "market_value": 175758300000000,
+    "hynix_unit_price": 1203000
   },
   "other_investments": [
     {
@@ -73,11 +73,11 @@
   "other_value": 4690000000000,
   "other_value_source": "SK스퀘어 IR (sksquare.com/kor/ir/nav.do)",
   "nav": {
-    "total": 167007100000000,
-    "per_share": 1265604,
-    "current_price": 687000,
-    "discount_rate": -45.72,
-    "hynix_stake_value": 162317100000000,
+    "total": 180448300000000,
+    "per_share": 1367464,
+    "current_price": 763000,
+    "discount_rate": -44.2,
+    "hynix_stake_value": 175758300000000,
     "other_value": 4690000000000,
     "shares_for_nav": 131958386,
     "dart_period": ""
