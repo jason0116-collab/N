@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-07T03:59:56.817Z",
+  "timestamp": "2026-12-07T07:41:27.936Z",
   "sk_square": {
     "code": "402340",
     "price": {
       "code": "402340",
       "name": "SK스퀘어",
-      "price": 778000,
-      "change": -1.89,
-      "change_price": -15000,
-      "volume": 344483,
+      "price": 772000,
+      "change": -2.65,
+      "change_price": -21000,
+      "volume": 502315,
       "market": "코스피",
       "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-07T12:59:55.962836+09:00",
+      "traded_at": "2026-12-07T16:41:27.238866+09:00",
       "source": "네이버금융(정규장 현재가)"
     },
     "shares": {
@@ -26,14 +26,14 @@
     "price": {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1242000,
-      "change": -0.88,
-      "change_price": -11000,
-      "volume": 2139547,
+      "price": 1241000,
+      "change": -0.96,
+      "change_price": -12000,
+      "volume": 3005040,
       "market": "코스피",
       "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-07T12:59:55.975855+09:00",
+      "traded_at": "2026-12-07T16:41:27.219315+09:00",
       "source": "네이버금융(정규장 현재가)"
     }
   },
@@ -41,8 +41,8 @@
     "company": "SK하이닉스(주)",
     "shares": 146100000,
     "ratio": 20.07,
-    "market_value": 181456200000000,
-    "hynix_unit_price": 1242000
+    "market_value": 181310100000000,
+    "hynix_unit_price": 1241000
   },
   "other_investments": [
     {
@@ -73,11 +73,11 @@
   "other_value": 4690000000000,
   "other_value_source": "SK스퀘어 IR (sksquare.com/kor/ir/nav.do)",
   "nav": {
-    "total": 186146200000000,
-    "per_share": 1410643,
-    "current_price": 778000,
-    "discount_rate": -44.85,
-    "hynix_stake_value": 181456200000000,
+    "total": 186000100000000,
+    "per_share": 1409536,
+    "current_price": 772000,
+    "discount_rate": -45.23,
+    "hynix_stake_value": 181310100000000,
     "other_value": 4690000000000,
     "shares_for_nav": 131958386,
     "dart_period": ""
