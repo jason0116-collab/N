@@ -3,12 +3,6 @@
   "count": 120,
   "series": [
     {
-      "date": "2026-06-30",
-      "price": 1697000,
-      "per_share_nav": 2969535,
-      "discount_rate": -42.85
-    },
-    {
       "date": "2026-07-01",
       "price": 1757000,
       "per_share_nav": 2869890,
@@ -721,6 +715,12 @@
       "price": 685000,
       "per_share_nav": 1330927,
       "discount_rate": -48.53
+    },
+    {
+      "date": "2026-12-23",
+      "price": 693000,
+      "per_share_nav": 1345320,
+      "discount_rate": -48.49
     }
   ]
 }
