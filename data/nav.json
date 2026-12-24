@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-23T12:43:45.746Z",
+  "timestamp": "2026-12-24T03:00:37.765Z",
   "sk_square": {
     "code": "402340",
     "price": {
       "code": "402340",
       "name": "SK스퀘어",
-      "price": 698000,
-      "change": 1.01,
-      "change_price": 7000,
-      "volume": 362158,
+      "price": 706000,
+      "change": 1.73,
+      "change_price": 12000,
+      "volume": 127525,
       "market": "코스피",
-      "market_status": "장마감",
+      "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-23T20:00:00+09:00",
+      "traded_at": "2026-12-24T12:00:37.270696+09:00",
       "source": "네이버금융(정규장 현재가)"
     },
     "shares": {
@@ -26,14 +26,14 @@
     "price": {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1187000,
-      "change": 0.42,
-      "change_price": 5000,
-      "volume": 1680083,
+      "price": 1178000,
+      "change": 0.08,
+      "change_price": 1000,
+      "volume": 830706,
       "market": "코스피",
-      "market_status": "장마감",
+      "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-23T20:00:00+09:00",
+      "traded_at": "2026-12-24T12:00:37.272196+09:00",
       "source": "네이버금융(정규장 현재가)"
     }
   },
@@ -41,8 +41,8 @@
     "company": "SK하이닉스(주)",
     "shares": 146100000,
     "ratio": 20.07,
-    "market_value": 173420700000000,
-    "hynix_unit_price": 1187000
+    "market_value": 172105800000000,
+    "hynix_unit_price": 1178000
   },
   "other_investments": [
     {
@@ -73,11 +73,11 @@
   "other_value": 4690000000000,
   "other_value_source": "SK스퀘어 IR (sksquare.com/kor/ir/nav.do)",
   "nav": {
-    "total": 178110700000000,
-    "per_share": 1349749,
-    "current_price": 698000,
-    "discount_rate": -48.29,
-    "hynix_stake_value": 173420700000000,
+    "total": 176795800000000,
+    "per_share": 1339784,
+    "current_price": 706000,
+    "discount_rate": -47.3,
+    "hynix_stake_value": 172105800000000,
     "other_value": 4690000000000,
     "shares_for_nav": 131958386,
     "dart_period": ""
