@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-29T15:35:21.808Z",
+  "timestamp": "2026-12-30T03:14:56.046Z",
   "sk_square": {
     "code": "402340",
     "price": {
       "code": "402340",
       "name": "SK스퀘어",
-      "price": 708000,
-      "change": 2.61,
-      "change_price": 18000,
-      "volume": 266791,
+      "price": 678000,
+      "change": -4.1,
+      "change_price": -29000,
+      "volume": 137795,
       "market": "코스피",
-      "market_status": "장마감",
+      "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-29T20:00:00+09:00",
+      "traded_at": "2026-12-30T12:14:55.251126+09:00",
       "source": "네이버금융(정규장 현재가)"
     },
     "shares": {
@@ -26,14 +26,14 @@
     "price": {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1156000,
-      "change": 1.94,
-      "change_price": 22000,
-      "volume": 2160788,
+      "price": 1118000,
+      "change": -3.37,
+      "change_price": -39000,
+      "volume": 676561,
       "market": "코스피",
-      "market_status": "장마감",
+      "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-29T20:00:00+09:00",
+      "traded_at": "2026-12-30T12:14:55.237878+09:00",
       "source": "네이버금융(정규장 현재가)"
     }
   },
@@ -41,8 +41,8 @@
     "company": "SK하이닉스(주)",
     "shares": 146100000,
     "ratio": 20.07,
-    "market_value": 168891600000000,
-    "hynix_unit_price": 1156000
+    "market_value": 163339800000000,
+    "hynix_unit_price": 1118000
   },
   "other_investments": [
     {
@@ -73,11 +73,11 @@
   "other_value": 4690000000000,
   "other_value_source": "SK스퀘어 IR (sksquare.com/kor/ir/nav.do)",
   "nav": {
-    "total": 173581600000000,
-    "per_share": 1315427,
-    "current_price": 708000,
-    "discount_rate": -46.18,
-    "hynix_stake_value": 168891600000000,
+    "total": 168029800000000,
+    "per_share": 1273354,
+    "current_price": 678000,
+    "discount_rate": -46.75,
+    "hynix_stake_value": 163339800000000,
     "other_value": 4690000000000,
     "shares_for_nav": 131958386,
     "dart_period": ""
