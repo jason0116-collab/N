@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-30T03:14:56.046Z",
+  "timestamp": "2026-12-30T05:54:30.686Z",
   "sk_square": {
     "code": "402340",
     "price": {
       "code": "402340",
       "name": "SK스퀘어",
-      "price": 678000,
-      "change": -4.1,
-      "change_price": -29000,
-      "volume": 137795,
+      "price": 679000,
+      "change": -3.96,
+      "change_price": -28000,
+      "volume": 205055,
       "market": "코스피",
       "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-30T12:14:55.251126+09:00",
+      "traded_at": "2026-12-30T14:54:30.213874+09:00",
       "source": "네이버금융(정규장 현재가)"
     },
     "shares": {
@@ -29,11 +29,11 @@
       "price": 1118000,
       "change": -3.37,
       "change_price": -39000,
-      "volume": 676561,
+      "volume": 1102690,
       "market": "코스피",
       "market_status": "장중",
       "is_nxt": false,
-      "traded_at": "2026-12-30T12:14:55.237878+09:00",
+      "traded_at": "2026-12-30T14:54:30.212385+09:00",
       "source": "네이버금융(정규장 현재가)"
     }
   },
@@ -75,8 +75,8 @@
   "nav": {
     "total": 168029800000000,
     "per_share": 1273354,
-    "current_price": 678000,
-    "discount_rate": -46.75,
+    "current_price": 679000,
+    "discount_rate": -46.68,
     "hynix_stake_value": 163339800000000,
     "other_value": 4690000000000,
     "shares_for_nav": 131958386,
